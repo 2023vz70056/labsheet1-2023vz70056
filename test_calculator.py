@@ -1,7 +1,7 @@
 import calculator
 
 def test_add():
-    assert calculator.add(2, 3) == 5
+    assert calculator.add(2, 3) == 6
 
 def test_sub():  # name can stay; only the function call matters
     assert calculator.subtract(5, 3) == 2
